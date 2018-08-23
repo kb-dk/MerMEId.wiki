@@ -6,7 +6,7 @@ For general questions about MerMEId, see also the [FAQ document](https://rawgit.
 
 ## Important changes
 
-Until July 2018, revision numbers refer to the number written in at line 40 (like `Rev. <xf:output value="substring-before(substring-after('$Revision: 1282 $','Revision: '),'$')"/>`). In a running instance of MerMEId, the revision number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page.
+Until July 2018, revision numbers refer to the number written in at line 40 (like `Rev. <xf:output value="substring-before(substring-after('$Revision: 1282 $','Revision: '),'$')"/>`). When running MerMEId, the revision number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page.
 
 From August 2018, revisions will refer to GitHub commits or pull requests.
 
