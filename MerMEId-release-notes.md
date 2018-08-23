@@ -3,7 +3,12 @@ The page lists important updates and information on additional actions necessary
 Of course, always remember to back up your data before transforming. Neither the software authors nor The Royal Danish Library can be held responsible for any loss of data caused by any use of their software.
 
 For general questions about MerMEId, see also the [FAQ document](https://rawgit.com/Det-Kongelige-Bibliotek/MerMEId/master/trunk/mermeid/manual/faq.html).
+
 ## Important changes
+
+Until July 2018, revision numbers refer to the number written in at line 40 (like `Rev. <xf:output value="substring-before(substring-after('$Revision: 1282 $','Revision: '),'$')"/>`). In a running instance of MerMEId, the revision number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page.
+
+From August 2018, revisions will refer to GitHub commits or pull requests.
 
 ### Rev. 1281, July 2018 	
 Following some discussions about whether to recommend the use of MARC or the much more detailed UNIMARC instrument and ensemble codes, MerMEId now offers both. Which one to use is determined by the instument and ensemble lists placed in the eXist 'library' folder. By default, MerMEId uses MARC (as it has always done). How to use the lists and how to switch between them is explained in the [FAQ document](https://rawgit.com/Det-Kongelige-Bibliotek/MerMEId/master/trunk/mermeid/manual/faq.html).
