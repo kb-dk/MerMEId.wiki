@@ -6,9 +6,9 @@ For general questions about MerMEId, see also the [FAQ document](https://rawgit.
 
 ## Important changes
 
-Until July 2018, revision numbers refer to the number written in at line 40 (like `Rev. <xf:output value="substring-before(substring-after('$Revision: 1282 $','Revision: '),'$')"/>`). When running MerMEId, the revision number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page.
+Revision numbers refer to the number written in [trunk/mermeid/forms/mei/edit-form-footer.xml](https://github.com/Det-Kongelige-Bibliotek/MerMEId/blob/master/trunk/mermeid/forms/mei/edit-form-footer.xml) at line 40 (like `Rev. <xf:output value="substring-before(substring-after('$Revision: 1282 $','Revision: '),'$')"/>`). When running MerMEId, the revision number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page.
 
-From August 2018, revisions will refer to GitHub commits or pull requests.
+As of 2018, revisions may refer to GitHub commits or pull requests instead.
 
 ### Rev. 1281, July 2018 	
 Following some discussions about whether to recommend the use of MARC or the much more detailed UNIMARC instrument and ensemble codes, MerMEId now offers both. Which one to use is determined by the instument and ensemble lists placed in the eXist 'library' folder. By default, MerMEId uses MARC (as it has always done). How to use the lists and how to switch between them is explained in the [FAQ document](https://rawgit.com/Det-Kongelige-Bibliotek/MerMEId/master/trunk/mermeid/manual/faq.html).
