@@ -14,7 +14,7 @@ Until version 2018, the numbers were encoded somewhat awkward (like `Rev. <xf:ou
 
 ## Important changes
 
-### [Version 2018.2](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/2018.2) 
+### [Version 2018.2](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/2018.2), February 2019 
 
 This is the last release using the MEI 3.0.0 schema. An upgrade to MEI 4.0.0 is planned for release in spring 2019. This release fixes quite a number of issues in version 2018, including Docker container configuration and transformation of data to HTML.
 
