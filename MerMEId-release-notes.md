@@ -3,7 +3,8 @@ The page lists important updates and information on additional actions necessary
 Of course, always remember to back up your data before transforming. Neither the software authors nor The Royal Danish Library can be held responsible for any loss of data caused by any use of their software.
 
 For general questions about MerMEId, see also the [FAQ document](https://rawgit.com/Det-Kongelige-Bibliotek/MerMEId/master/trunk/mermeid/manual/faq.html).
-## A note about version numbers
+
+## A note on version numbers
 When running MerMEId, the version number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page. In the source code, the version number is found in [trunk/mermeid/forms/mei/edit-form-footer.xml](https://github.com/Det-Kongelige-Bibliotek/MerMEId/blob/master/trunk/mermeid/forms/mei/edit-form-footer.xml) at line 40.  
 
 As of 2018, version main numbers refer to the year of publication. Minor releases keep the year of the main version followed by a sub-number regardless of the year of release (for instance, version 2018.2 released in 2019).
