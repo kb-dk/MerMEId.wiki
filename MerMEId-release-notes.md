@@ -14,7 +14,9 @@ Until version 2018, the numbers were encoded somewhat awkward (like `Rev. <xf:ou
 
 ## Important changes
 
-### [Version 2018.2](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/2018.2) is the last release using the MEI 3.0.0 schema. An upgrade to MEI 4.0.0 is planned for release in spring 2019. This release fixes quite a number of issues in version 2018, including Docker container configuration and transformation of data to HTML.
+### [Version 2018.2](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/2018.2) 
+
+This is the last release using the MEI 3.0.0 schema. An upgrade to MEI 4.0.0 is planned for release in spring 2019. This release fixes quite a number of issues in version 2018, including Docker container configuration and transformation of data to HTML.
 
 ### [Version 2018](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/MerMEId20181010), October 2018
 This version - the first proper release on GitHub - includes a major rework of parts of the infrastructure. It moves MerMEId to eXist 4.4 instead of eXist 2. It also simplifies the architecture by omitting the "filter" java component. The filter's functionality - that is, transforming data on the way to and from the editor in order to make - is now handled by XQuery scripts instead. Please note, however, that this simplification comes at a price: MerMEId can no longer pass user credentials to Orbeon, meaning that automatic recording of the user's login name in the change log (`<revisionDesc>`) is not possible any more. So please write your name in the log manually. 
