@@ -3,12 +3,20 @@ The page lists important updates and information on additional actions necessary
 Of course, always remember to back up your data before transforming. Neither the software authors nor The Royal Danish Library can be held responsible for any loss of data caused by any use of their software.
 
 For general questions about MerMEId, see also the [FAQ document](https://rawgit.com/Det-Kongelige-Bibliotek/MerMEId/master/trunk/mermeid/manual/faq.html).
+## A note about version numbers
+When running MerMEId, the version number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page. In the source code, the version number is found in [trunk/mermeid/forms/mei/edit-form-footer.xml](https://github.com/Det-Kongelige-Bibliotek/MerMEId/blob/master/trunk/mermeid/forms/mei/edit-form-footer.xml) at line 40.  
+
+As of 2018, version main numbers refer to the year of publication. Minor releases keep the year of the main version followed by a sub-number regardless of the year of release (for instance, version 2018.2 released in 2019).
+
+Until version 2018, the numbers were encoded somewhat awkward (like `Rev. <xf:output value="substring-before(substring-after('$Revision: 1282 $','Revision: '),'$')"/>`); this is reminiscent of MerMEId's original development environment (Subversion). After moving to GitHub the numbers have been updated manually, which has been done infrequently only. Our apologies.
+
 
 ## Important changes
 
-Revision numbers refer to the number written in [trunk/mermeid/forms/mei/edit-form-footer.xml](https://github.com/Det-Kongelige-Bibliotek/MerMEId/blob/master/trunk/mermeid/forms/mei/edit-form-footer.xml) at line 40 (like `Rev. <xf:output value="substring-before(substring-after('$Revision: 1282 $','Revision: '),'$')"/>`). When running MerMEId, the revision number is displayed when clicking on the MerMEId logo in the lower right corner of any editor page.
-
-As of 2018, revisions may refer to GitHub commits or pull requests instead.
+### [Version 2018](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/MerMEId20181010)
+This version - the first proper release on GitHub - includes a major rework of parts of the infrastructure. It moves MerMEId to eXist 4.4 instead of eXist 2. It also simplifies the architecture by omitting the "filter" java component. The filter's functionality - that is, transforming data on the way to and from the editor in order to make - is now handled by XQuery scripts instead. Please note, however, that this simplification comes at a price: MerMEId can no longer pass user credentials to Orbeon.
+This version turned out to have some installation and configuration issues, so we strongly recommend using release 2018.2 instead. 
+Unfortunately the version number was not updated in this release, so in the code still reads "Revision 1284", dated 7 September 2018. Sorry.
 
 ### Rev. 1281, July 2018 	
 Following some discussions about whether to recommend the use of MARC or the much more detailed UNIMARC instrument and ensemble codes, MerMEId now offers both. Which one to use is determined by the instument and ensemble lists placed in the eXist 'library' folder. By default, MerMEId uses MARC (as it has always done). How to use the lists and how to switch between them is explained in the [FAQ document](https://rawgit.com/Det-Kongelige-Bibliotek/MerMEId/master/trunk/mermeid/manual/faq.html).
