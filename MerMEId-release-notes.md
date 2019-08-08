@@ -14,6 +14,10 @@ Until version 2018, the numbers were encoded somewhat awkward (like `Rev. <xf:ou
 
 ## Important changes
 
+### [Version 2019.1](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/2019.1) for MEI 4.0.0 and Docker, August 2019 
+
+This is the first release using MEI 4.0.0. To migrate data from an MEI 3.0.0 MerMEId version you may use the transformation [MerMEId_MEI_3_to_4.xsl](https://github.com/Det-Kongelige-Bibliotek/MerMEId/blob/master/trunk/mermeid/transforms/mei/utils/MerMEId_MEI_3_to_4.xsl). IMPORTANT: Please note that this release is intended for Docker installation only. Non-Docker installation may or may not work (incompatibilities causing XInclude to fail have been reported).
+
 ### [Version 2018.2](https://github.com/Det-Kongelige-Bibliotek/MerMEId/releases/tag/2018.2), February 2019 
 
 This is the last release using the MEI 3.0.0 schema. An upgrade to MEI 4.0.0 is planned for release in spring 2019. This release fixes quite a number of issues in version 2018, including Docker container configuration and transformation of data to HTML.
