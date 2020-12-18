@@ -1,3 +1,7 @@
+## Please note:
+The Royal Danish Library is not working on this project any longer. Please visit the [Edirom/MerMEId](https://github.com/Edirom/MerMEId) repo instead to see the latest state of the software and follow current development.
+Thank you to everyone who has used, contributed to or supported MerMEId in the past, and most sincere thanks to the Edirom staff and the Austrian Academy of Sciences for taking over! 
+
 ## Installation and access
 * [Can I install MerMEId on my laptop?](#can-i-install-mermeid-on-my-laptop)
 * [Can I use The Royal Library's MerMEId server for our project?](#can-i-use-the-royal-librarys-mermeid-server-for-our-project)
@@ -24,9 +28,6 @@
 ## Publishing
 * [I have published a file from the file list, but nothing happens except that the 'Publish' indicator turns green. What is supposed to happen?](#i-have-published-a-file-from-the-file-list-but-nothing-happens-except-that-the-publish-indicator-turns-green-what-is-supposed-to-happen)
 * [I would like to make a web catalog like the CNW. Is the user interface included in MerMEId?](#i-would-like-to-make-a-web-catalog-like-the-cnw-is-the-user-interface-included-in-mermeid)
-
-## Contact
-* [How do I stay informed about changes and updates?](#how-do-i-stay-informed-about-changes-and-updates)
 
 ***
 
@@ -109,11 +110,3 @@ There's no way we can predict how and where you want to publish your data. By de
 ### I would like to make a web catalog like the CNW. Is the user interface included in MerMEId?
 
 No. MerMEId is a tool for creating and editing the XML data for a catalogue of works or sources, not a presentation tool. We're quite sure that every project will want to have their data presented in their own way, so we haven't made our presentation part of MerMEId. To create the public CNW catalogue, we basically use MerMEId's MEI-to-HTML transformation, and add a few exceptions and alterations on top of it. We have added a few XQuery files for the search facilities and a couple of flat HTML files for the text-only pages. A few more XQuery scripts wrap the pages with a header and a footer. We are happy to share the code with you if you like.
-
-## Contact
-
-### How do I stay informed about changes and updates?
-
-We recommend that you sign up for MerMEId news. There's a subscription form at DCM's MerMEId project page (in the right column). Don't worry – we will not flood your inbox with mails. We will send a mail only when releasing major upgrades or if there are other important MerMEId-related announcements.
-A list of important information about releases, transformation of data, and known issues is compiled at http://www.kb.dk/en/nb/dcm/projekter/mermeid/.
-Finally, you may also want to follow the discussions about the development of the MEI schema which defines the structure of the (meta-)data produced by MerMEId. The MEI community even has a special interest group concerned with cataloging and metadata with its own mailing list where discussions regarding the encoding of musical metadata take place. Important MerMEId announcements will be posted there as well.
