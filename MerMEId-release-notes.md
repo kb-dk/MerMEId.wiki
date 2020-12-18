@@ -1,4 +1,9 @@
-The page lists important updates and information on additional actions necessary to keep your MerMEId installation up to date. Depending on your current MerMEId revision, a number of data transforms may be necessary to update your data. In that case, the transformations should be applied stepwise, starting with the oldest one.
+## Please note:
+The Royal Danish Library is not working on this project any longer. Please visit the [Edirom/MerMEId](https://github.com/Edirom/MerMEId) repo instead to see the latest state of the software and follow current development.
+Thank you to everyone who has used, contributed to or supported MerMEId in the past, and most sincere thanks to the Edirom staff and the Austrian Academy of Sciences for taking over! 
+***
+
+This page lists important updates and information on additional actions necessary to keep your MerMEId installation up to date. Depending on your current MerMEId revision, a number of data transforms may be necessary to update your data. In that case, the transformations should be applied stepwise, starting with the oldest one.
 
 Of course, always remember to back up your data before transforming. Neither the software authors nor The Royal Danish Library can be held responsible for any loss of data caused by any use of their software.
 
